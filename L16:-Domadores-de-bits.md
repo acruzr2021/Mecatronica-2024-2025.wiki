@@ -12,5 +12,10 @@ Resultado:
 
 ![WhatsApp Image 2024-11-04 at 13 52 48](https://github.com/user-attachments/assets/97c0e5cf-0b0e-4b2f-9453-74483946ed5b)
 
+Pulsadores:
+
 ![imagen](https://github.com/user-attachments/assets/e5025e52-df85-4e04-a60a-8194723a1f67)
 
+Pulsadores invertidos:
+
+![WhatsApp Image 2024-11-04 at 14 08 57](https://github.com/user-attachments/assets/67601dc3-87c1-4ecf-8470-2279bbba5dbc)
