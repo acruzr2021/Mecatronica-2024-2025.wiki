@@ -34,4 +34,4 @@ Buses:
 
 ![WhatsApp Image 2024-11-04 at 14 19 53](https://github.com/user-attachments/assets/5b67119e-ea40-426c-9441-5285c9e89c53)
 
-![WhatsApp Image 2024-11-04 at 14 19 53](https://github.com/user-attachments/assets/5b67119e-ea40-426c-9441-5285c9e89c53)
+![WhatsApp Image 2024-11-04 at 14 28 34](https://github.com/user-attachments/assets/ba248af6-5ffd-40be-9ae1-939d34c570eb)
