@@ -24,4 +24,7 @@ Cambiar el estado del led:
 
 ![WhatsApp Image 2024-11-04 at 14 10 35](https://github.com/user-attachments/assets/7195bdd9-01f4-457c-805d-00edbc1e89be)
 
+Buses:
+
+![imagen](https://github.com/user-attachments/assets/250cd2b5-2095-4b45-8145-bcf6e6182c90)
 
