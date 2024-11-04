@@ -28,3 +28,9 @@ Buses:
 
 ![imagen](https://github.com/user-attachments/assets/250cd2b5-2095-4b45-8145-bcf6e6182c90)
 
+170 en binario:
+
+![WhatsApp Image 2024-11-04 at 14 19 54](https://github.com/user-attachments/assets/579c3d50-bfd0-4992-837b-a7691a8a23bd)
+
+![WhatsApp Image 2024-11-04 at 14 19 53](https://github.com/user-attachments/assets/5b67119e-ea40-426c-9441-5285c9e89c53)
+
