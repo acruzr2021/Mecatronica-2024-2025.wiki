@@ -22,5 +22,6 @@ Pulsadores invertidos:
 
 Cambiar el estado del led:
 
-![WhatsApp Image 2024-11-04 at 14 08 57](https://github.com/user-attachments/assets/4886e687-83e4-4c72-8ca0-01b05057a1fc)
+![WhatsApp Image 2024-11-04 at 14 10 35](https://github.com/user-attachments/assets/7195bdd9-01f4-457c-805d-00edbc1e89be)
+
 
