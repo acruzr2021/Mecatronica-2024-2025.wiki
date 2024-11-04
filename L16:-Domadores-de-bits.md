@@ -7,3 +7,10 @@ Reto 2:
 ![Captura desde 2024-11-04 13-53-56](https://github.com/user-attachments/assets/66e937c7-1070-4317-ab99-3f216b344f01)
 
 ![imagen](https://github.com/user-attachments/assets/37782063-28a7-417a-a44d-5d7e0128f3a4)
+
+Resultado:
+
+![WhatsApp Image 2024-11-04 at 13 52 48](https://github.com/user-attachments/assets/97c0e5cf-0b0e-4b2f-9453-74483946ed5b)
+
+![imagen](https://github.com/user-attachments/assets/e5025e52-df85-4e04-a60a-8194723a1f67)
+
