@@ -1,3 +1,7 @@
+En esta clase exploramos el mundo del diseño digital, enfocándonos en cómo trabajar con datos binarios de manera eficiente. Profundizamos en el uso de herramientas y técnicas para manipular bits, el lenguaje fundamental de los sistemas digitales. Aprendimos cómo optimizar operaciones, gestionar datos y controlar señales en un nivel más detallado, reforzando los conceptos con ejemplos prácticos. Este enfoque no solo nos ayudó a entender mejor la lógica digital, sino también a apreciar la elegancia detrás del diseño de hardware. Una experiencia clave para desarrollar habilidades fundamentales en la programación y diseño de sistemas electrónicos.
+
+Aquí dejo un poco del trabajo de clase:
+
 Reto 1:
 
 ![imagen](https://github.com/user-attachments/assets/9fbc30f5-1936-457a-a232-c83885692c20)
