@@ -1,4 +1,4 @@
-En esta sesión, aprenderemos a diseñar una placa de circuito impreso (PCB) sencilla, que incluye dos LEDs y un conector, utilizando la herramienta KiCad en su versión 8.
+En estas sesiones, aprenderemos a diseñar una placa de circuito impreso (PCB) sencilla, que incluye dos LEDs y un conector, utilizando la herramienta KiCad en su versión 8.
 
 Como primer paso, hicimos el esquemático de la placa con 2 LEDs y un conector de 3 pines:
 
